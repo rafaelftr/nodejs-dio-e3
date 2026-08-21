@@ -1,0 +1,15 @@
+node_modules/
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Generated QR Code and test output
+qrcode.png
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
